@@ -1,14 +1,15 @@
+
 {
   "name": "denius-md5-api",
-  "version": "1.0.0",
-  "description": "Denius MD5 prediction API with persistent history",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Denius MD5 API - HTML engine parity and session-safe polling",
   "main": "server.js",
-  "type": "commonjs",
   "scripts": {
     "start": "node server.js"
   },
   "engines": {
-    "node": ">=18"
+    "node": ">=20"
   },
   "dependencies": {
     "pg": "^8.16.3"
