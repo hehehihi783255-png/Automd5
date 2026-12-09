@@ -1,0 +1,16 @@
+{
+  "name": "denius-md5-api",
+  "version": "1.0.0",
+  "description": "Denius MD5 prediction API with persistent history",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "pg": "^8.16.3"
+  }
+}
