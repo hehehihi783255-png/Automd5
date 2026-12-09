@@ -1,0 +1,15 @@
+{
+  "history": [],
+  "lastSession": null,
+  "stats": {
+    "total": 0,
+    "correct": 0,
+    "wrong": 0,
+    "skipped": 0
+  },
+  "engine": {
+    "skipStreak": 0,
+    "flipMode": false,
+    "pending": null
+  }
+}
