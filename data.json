@@ -1,15 +1,17 @@
+
 {
-  "history": [],
-  "lastSession": null,
-  "stats": {
-    "total": 0,
-    "correct": 0,
-    "wrong": 0,
-    "skipped": 0
-  },
-  "engine": {
+  "observations": [],
+  "predictions": [],
+  "state": {
     "skipStreak": 0,
+    "recentChecks": [],
     "flipMode": false,
-    "pending": null
-  }
+    "flipActivatedAt": null
+  },
+  "algorithmVersion": 2,
+  "lastSourceSession": null,
+  "lastTargetSession": null,
+  "lastSyncAt": null,
+  "lastSyncWarning": null,
+  "updatedAt": null
 }
